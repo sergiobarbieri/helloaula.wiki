@@ -15,5 +15,5 @@ As instruções abaixo é destinada para importar o projeto "Spring Boot" em uma
 7. A última mensagem da console deverá ser:
 2018-02-28 12:25:12.879  INFO 8440 --- [  restartedMain] s.b.c.e.t.TomcatEmbeddedServletContainer : Tomcat started on port(s): 8080 (http)
 2018-02-28 12:25:12.879  INFO 8440 --- [  restartedMain] b.c.d.h.HellodrummondApplication         : Started HellodrummondApplication in 2.335 seconds (JVM running for 3.106)
-8. Valide o projeto entrado no navegador e digitando a URL:http://localhost:8080/hello
+8. Valide o projeto entrado no navegador e digitando a URL:http://localhost:8888/hello
 
